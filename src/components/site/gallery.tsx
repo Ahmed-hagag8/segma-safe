@@ -189,7 +189,7 @@ export function Gallery() {
                 type="button"
                 onClick={() => lightGo(-1)}
                 aria-label={t.gallery.prevAria}
-                className="absolute start-3 top-1/2 flex size-12 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white backdrop-blur-md transition-colors hover:bg-brand"
+                className="absolute start-2 top-1/2 flex size-10 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white backdrop-blur-md transition-colors hover:bg-brand sm:start-3 sm:size-12"
               >
                 <BackIcon className="size-5" aria-hidden="true" />
               </button>
@@ -197,7 +197,7 @@ export function Gallery() {
                 type="button"
                 onClick={() => lightGo(1)}
                 aria-label={t.gallery.nextAria}
-                className="absolute end-3 top-1/2 flex size-12 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white backdrop-blur-md transition-colors hover:bg-brand"
+                className="absolute end-2 top-1/2 flex size-10 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white backdrop-blur-md transition-colors hover:bg-brand sm:end-3 sm:size-12"
               >
                 <ForwardIcon className="size-5" aria-hidden="true" />
               </button>
@@ -206,7 +206,7 @@ export function Gallery() {
                 type="button"
                 onClick={() => setOpen(null)}
                 aria-label={t.gallery.closeAria}
-                className="absolute -top-3 end-0 flex size-11 -translate-y-full items-center justify-center rounded-xl bg-white text-ink shadow-lg transition-transform hover:scale-110"
+                className="absolute top-3 end-3 flex size-10 items-center justify-center rounded-xl bg-white text-ink shadow-lg transition-transform hover:scale-110 sm:-top-3 sm:end-0 sm:size-11 sm:-translate-y-full"
               >
                 <X className="size-6" aria-hidden="true" />
               </button>
@@ -283,7 +283,7 @@ function DeckCard({
             onOpen();
           }}
           aria-label={title}
-          className="absolute end-4 top-4 flex size-10 items-center justify-center rounded-xl bg-white/15 text-white opacity-0 backdrop-blur-md transition-all duration-300 hover:rotate-6 hover:bg-brand focus-visible:opacity-100 group-hover:rotate-6 group-hover:opacity-100"
+          className="absolute end-4 top-4 flex size-10 items-center justify-center rounded-xl bg-white/15 text-white opacity-100 backdrop-blur-md transition-all duration-300 hover:rotate-6 hover:bg-brand focus-visible:opacity-100 sm:opacity-0 sm:group-hover:rotate-6 sm:group-hover:opacity-100"
         >
           <Expand className="size-5" aria-hidden="true" />
         </button>
@@ -333,11 +333,11 @@ function DeckCard({
   }
 
   return (
-    <div className="sticky top-0 flex h-svh items-center justify-center px-4 sm:px-6">
+    <div className="sticky top-0 flex h-svh items-center justify-center px-4 pt-[72px] sm:px-6 lg:pt-0">
       <motion.article
         style={{ scale, willChange: "transform" }}
         aria-label={title}
-        className="relative grid h-[78svh] w-full max-w-5xl grid-rows-[42%_58%] overflow-hidden rounded-[2rem] border border-border bg-card shadow-[0_45px_90px_-35px_rgba(20,20,22,0.6)] will-change-transform lg:h-[70svh] lg:grid-cols-2 lg:grid-rows-1"
+        className="relative grid h-[calc(100svh-96px)] min-h-[380px] max-h-[680px] w-full max-w-5xl grid-rows-[42%_58%] overflow-hidden rounded-[2rem] border border-border bg-card shadow-[0_45px_90px_-35px_rgba(20,20,22,0.6)] will-change-transform md:grid-cols-2 md:grid-rows-1 lg:h-[70svh] lg:max-h-none"
       >
         {body}
         <motion.div

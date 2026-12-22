@@ -37,7 +37,7 @@ export function Navbar() {
           : "bg-transparent"
       )}
     >
-      <div className="container-fluid flex h-[72px] items-center justify-between gap-4">
+      <div className="container-fluid flex h-18 items-center justify-between gap-4">
         {/* Logo */}
         <a href="#home" className="flex items-center gap-3 shrink-0" aria-label={t.nav.homeAria}>
           <span className="relative block size-12 overflow-hidden rounded-xl bg-white ring-1 ring-black/10 shadow-sm">
@@ -61,45 +61,45 @@ export function Navbar() {
         </a>
 
         {/* Desktop links */}
-        <nav className="hidden lg:flex items-center gap-1" aria-label={t.nav.mainNav}>
+        <nav className="hidden xl:flex items-center gap-0.5 2xl:gap-1" aria-label={t.nav.mainNav}>
           {t.nav.links.map((link) => (
             <a
               key={link.href}
               href={link.href}
               className={cn(
-                "group relative rounded-lg px-3.5 py-2 text-[15px] font-bold transition-colors",
+                "group relative whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-bold transition-colors 2xl:px-3.5 2xl:text-[15px]",
                 scrolled
                   ? "text-foreground/80 hover:text-brand"
                   : "text-white/85 hover:text-white"
               )}
             >
               {link.label}
-              <span className="absolute inset-x-3 -bottom-0.5 h-0.5 origin-center scale-x-0 rounded-full bg-brand transition-transform duration-300 group-hover:scale-x-100" />
+              <span className="absolute inset-x-2.5 -bottom-0.5 h-0.5 origin-center scale-x-0 rounded-full bg-brand transition-transform duration-300 group-hover:scale-x-100 2xl:inset-x-3" />
             </a>
           ))}
         </nav>
 
         {/* Desktop CTA */}
-        <div className="hidden lg:flex items-center gap-2.5 shrink-0">
+        <div className="hidden xl:flex items-center gap-2 shrink-0 2xl:gap-2.5">
           <LangToggle scrolled={scrolled} />
           <ThemeToggle scrolled={scrolled} />
           <a
             href="#contact"
-            className="group relative inline-flex h-11 items-center gap-2 overflow-hidden rounded-xl bg-brand px-5 text-sm font-extrabold text-white shadow-lg shadow-brand/30 transition-all hover:bg-brand-dark hover:shadow-brand/50 hover:-translate-y-0.5"
+            className="group relative inline-flex h-11 items-center gap-2 overflow-hidden whitespace-nowrap rounded-xl bg-brand px-4 text-sm font-extrabold text-white shadow-lg shadow-brand/30 transition-all hover:bg-brand-dark hover:shadow-brand/50 hover:-translate-y-0.5 2xl:px-5"
           >
-            <span className="absolute inset-0 -translate-x-full bg-gradient-to-l from-transparent via-white/25 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
+            <span className="absolute inset-0 -translate-x-full bg-linear-to-l from-transparent via-white/25 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
             {t.nav.freeSurvey}
           </a>
         </div>
 
-        {/* Mobile toggle */}
+        {/* Mobile / tablet toggle */}
         <button
           type="button"
           onClick={() => setOpen((v) => !v)}
           aria-label={open ? t.nav.closeMenu : t.nav.openMenu}
           aria-expanded={open}
           className={cn(
-            "lg:hidden inline-flex size-11 items-center justify-center rounded-xl transition-colors",
+            "xl:hidden inline-flex size-11 items-center justify-center rounded-xl transition-colors",
             scrolled
               ? "text-foreground hover:bg-muted"
               : "text-white hover:bg-white/10"
@@ -117,7 +117,7 @@ export function Navbar() {
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.32, ease: "easeInOut" }}
-            className="lg:hidden overflow-hidden border-t border-border bg-background/97 backdrop-blur-xl"
+            className="xl:hidden overflow-hidden border-t border-border bg-background/97 backdrop-blur-xl"
             aria-label={t.nav.mobileNav}
           >
             <div className="container-fluid flex max-h-[calc(100dvh-72px)] flex-col gap-1 py-4 overflow-y-auto">
@@ -134,7 +134,7 @@ export function Navbar() {
                   {link.label}
                 </motion.a>
               ))}
-              <div className="mt-3 flex items-center justify-between gap-2">
+              <div className="mt-3 flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                 <div className="flex items-center gap-2">
                   <LangToggle scrolled />
                   <ThemeToggle scrolled />
@@ -145,7 +145,7 @@ export function Navbar() {
                   initial={{ opacity: 0, y: 12 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.35 }}
-                  className="inline-flex h-12 flex-1 items-center justify-center rounded-xl bg-brand px-3 text-sm font-extrabold text-white shadow-lg shadow-brand/30"
+                  className="inline-flex h-12 w-full items-center justify-center rounded-xl bg-brand px-4 text-sm font-extrabold text-white shadow-lg shadow-brand/30 sm:w-auto sm:flex-1"
                 >
                   {t.nav.freeSurveyLong}
                 </motion.a>

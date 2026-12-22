@@ -129,6 +129,7 @@
   }
   html {
     scroll-behavior: smooth;
+    overflow-x: clip;
     /* hide the scrollbar while keeping scrolling functional */
     scrollbar-width: none;
     -ms-overflow-style: none;

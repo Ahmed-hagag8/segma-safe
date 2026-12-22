@@ -193,7 +193,7 @@ export function Contact() {
             <form
               onSubmit={handleSubmit(onSubmit)}
               noValidate
-              className="relative h-full overflow-hidden rounded-[2rem] border border-border bg-card p-7 shadow-xl shadow-ink/10 sm:p-9"
+              className="relative h-full overflow-hidden rounded-[2rem] border border-border bg-card p-5 shadow-xl shadow-ink/10 sm:p-9"
             >
               <span
                 className="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-l from-brand via-brand-bright to-brand-dark"
@@ -320,7 +320,7 @@ function InfoCard({
   children: React.ReactNode;
 }) {
   return (
-    <div className="flex gap-4 rounded-3xl border border-border bg-card p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-brand/30 hover:shadow-xl hover:shadow-brand/10">
+    <div className="flex gap-3.5 rounded-3xl border border-border bg-card p-4 shadow-sm transition-all hover:-translate-y-1 hover:border-brand/30 hover:shadow-xl hover:shadow-brand/10 sm:gap-4 sm:p-6">
       <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-accent text-brand">
         {icon}
       </span>

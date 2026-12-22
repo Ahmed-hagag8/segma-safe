@@ -42,26 +42,26 @@ export function Hero() {
       id="home"
       ref={sectionRef}
       onPointerMove={onPointerMove}
-      className="relative overflow-hidden bg-ink pt-[72px] text-white"
+      className="relative overflow-hidden bg-ink pt-18 text-white"
       aria-label={t.hero.introAria}
     >
       {/* backdrop: grid + orbs + ribbons */}
       <div className="absolute inset-0 bg-grid-dark" aria-hidden="true" />
       <div
-        className="absolute -top-32 -start-32 size-[480px] rounded-full bg-brand/25 blur-[130px] animate-orb"
+        className="absolute -top-32 -inset-s-32 size-120 rounded-full bg-brand/25 blur-[130px] animate-orb"
         aria-hidden="true"
       />
       <div
-        className="absolute top-1/3 -end-40 size-[520px] rounded-full bg-brand-bright/15 blur-[140px] animate-orb [animation-delay:-6s]"
+        className="absolute top-1/3 -inset-e-40 size-130nded-full bg-brand-bright/15 blur-[140px] animate-orb [animation-delay:-6s]"
         aria-hidden="true"
       />
       {/* diagonal red ribbons echoing the logo */}
       <div
-        className="absolute -top-10 end-[-80px] h-[220px] w-[420px] rotate-12 bg-gradient-to-l from-brand to-brand-dark opacity-25 blur-sm [clip-path:polygon(15%_0,100%_0,100%_100%,0_100%)]"
+        className="absolute -top-10 -inset-e-20 h-55 w-105 rotate-12 bg-linear-to-l from-brand to-brand-dark opacity-25 blur-sm [clip-path:polygon(15%_0,100%_0,100%_100%,0_100%)]"
         aria-hidden="true"
       />
       <div
-        className="absolute bottom-[-60px] start-[-60px] h-[190px] w-[380px] -rotate-12 bg-gradient-to-r from-brand-dark to-transparent opacity-20 [clip-path:polygon(0_0,100%_0,85%_100%,0_100%)]"
+        className="absolute -bottom-15 -inset-s-15 h-47.5 w-95 -rotate-12 bg-linear-to-r from-brand-dark to-transparent opacity-20 [clip-path:polygon(0_0,100%_0,85%_100%,0_100%)]"
         aria-hidden="true"
       />
       {/* floating embers */}
@@ -69,7 +69,7 @@ export function Hero() {
 
       <motion.div
         style={{ y: exitY, opacity: exitOpacity }}
-        className="container-site relative grid min-h-[calc(100svh-72px)] items-center gap-14 py-14 lg:grid-cols-[1.05fr_0.95fr] lg:py-20"
+        className="container-site relative grid min-h-[calc(100svh-72px)] items-center gap-12 pt-10 pb-16 sm:gap-14 sm:pt-14 sm:pb-20 lg:grid-cols-[1.05fr_0.95fr] lg:py-24"
       >
         {/* ── copy ── */}
         <div className="text-center lg:text-start">
@@ -77,18 +77,18 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: easeOut }}
-            className="inline-flex items-center gap-2.5 rounded-full border border-brand/40 bg-brand/10 px-4 py-2 text-sm font-bold text-brand-bright backdrop-blur-sm"
+            className="inline-flex max-w-full items-center gap-2 rounded-full border border-brand/40 bg-brand/10 px-3.5 py-1.5 text-xs font-bold text-brand-bright backdrop-blur-sm sm:gap-2.5 sm:px-4 sm:py-2 sm:text-sm"
           >
-            <Award className="size-4" />
-            {t.hero.badge}
-            <span className="flex gap-0.5 text-amber-400" aria-hidden="true">
+            <Award className="size-4 shrink-0" />
+            <span>{t.hero.badge}</span>
+            <span className="hidden gap-0.5 text-amber-400 sm:flex" aria-hidden="true">
               <Star className="size-3.5 fill-current" />
               <Star className="size-3.5 fill-current" />
               <Star className="size-3.5 fill-current" />
             </span>
           </motion.div>
 
-          <h1 className="mt-6 text-4xl font-black leading-[1.3] sm:text-5xl lg:text-[3.4rem] lg:leading-[1.28]">
+          <h1 className="mt-6 text-[1.65rem] font-black leading-normal sm:text-5xl sm:leading-[1.32] lg:text-[3.4rem] lg:leading-[1.3]">
             <Line delay={0.12}>{t.hero.l1}</Line>
             <Line delay={0.24}>
               <span className="relative inline-block text-brand">
@@ -97,7 +97,7 @@ export function Hero() {
                   initial={{ scaleX: 0 }}
                   animate={{ scaleX: 1 }}
                   transition={{ delay: 0.9, duration: 0.7, ease: easeOut }}
-                  className="absolute inset-x-0 -bottom-1 h-1.5 origin-left rounded-full bg-brand/70 rtl:origin-right"
+                  className="absolute inset-x-0 -bottom-2 h-1 origin-left rounded-full bg-brand/70 rtl:origin-right sm:h-1.5"
                 />
               </span>{" "}
               {t.hero.l2b}
@@ -120,14 +120,14 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.62, duration: 0.6, ease: easeOut }}
-            className="mt-8 flex flex-wrap items-center justify-center gap-3.5 lg:justify-start"
+            className="mt-8 flex flex-col items-stretch justify-center gap-3.5 sm:flex-row sm:flex-wrap sm:items-center lg:justify-start"
           >
-          <Magnetic>
+          <Magnetic className="w-full sm:w-auto">
             <a
               href="#contact"
-              className="group relative inline-flex h-13 items-center gap-2 overflow-hidden rounded-xl bg-brand px-7 py-3.5 text-base font-extrabold text-white shadow-xl shadow-brand/40 transition-all hover:-translate-y-0.5 hover:bg-brand-dark hover:shadow-brand/60"
+              className="group relative inline-flex h-13 w-full items-center justify-center gap-2 overflow-hidden rounded-xl bg-brand px-7 py-3.5 text-base font-extrabold text-white shadow-xl shadow-brand/40 transition-all hover:-translate-y-0.5 hover:bg-brand-dark hover:shadow-brand/60 sm:w-auto"
             >
-              <span className="absolute inset-0 -translate-x-full bg-gradient-to-l from-transparent via-white/25 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
+              <span className="absolute inset-0 -translate-x-full bg-linear-to-l from-transparent via-white/25 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
               {t.hero.ctaPrimary}
               <DirArrow className="size-5 transition-transform" />
             </a>
@@ -136,7 +136,7 @@ export function Hero() {
               href={whatsappUrl(lang)}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-13 items-center gap-2 rounded-xl border border-white/20 bg-white/5 px-7 py-3.5 text-base font-extrabold text-white backdrop-blur-sm transition-all hover:-translate-y-0.5 hover:border-brand/60 hover:bg-brand/15"
+              className="inline-flex h-13 w-full items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/5 px-7 py-3.5 text-base font-extrabold text-white backdrop-blur-sm transition-all hover:-translate-y-0.5 hover:border-brand/60 hover:bg-brand/15 sm:w-auto"
             >
               <WhatsAppIcon className="size-5 text-[#25D366]" />
               {t.hero.ctaWhatsapp}
@@ -190,12 +190,12 @@ export function Hero() {
           initial={{ opacity: 0, scale: 0.92 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 0.35, duration: 0.8, ease: easeOut }}
-          className="relative mx-auto w-full max-w-[520px]"
+          className="relative mx-auto w-full max-w-130 lg:pb-12"
         >
           {/* main frame */}
           <motion.div
             style={{ x: imgX, y: imgY }}
-            className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-white/15 shadow-2xl shadow-black/60"
+            className="relative aspect-4/5 overflow-hidden rounded-4xl border border-white/15 shadow-2xl shadow-black/60"
           >
             <Image
               src="/images/machine-diesel.jpg"
@@ -205,58 +205,61 @@ export function Hero() {
               className="object-cover"
               priority
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-ink/20" />
+            <div className="absolute inset-0 bg-linear-to-t from-ink/80 via-transparent to-ink/20" />
             {/* bottom caption */}
-            <div className="absolute inset-x-5 bottom-5 flex items-center gap-3 rounded-2xl border border-white/15 bg-ink/70 px-4 py-3 backdrop-blur-md">
+            <div className="absolute inset-x-3 bottom-3 flex items-center gap-3 rounded-2xl border border-white/15 bg-ink/75 px-3.5 py-2.5 backdrop-blur-md sm:inset-x-5 sm:bottom-5 sm:px-4 sm:py-3">
               <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-brand text-white">
                 <Flame className="size-5" />
               </span>
-              <div className="text-sm">
+              <div className="min-w-0 text-sm">
                 <p className="font-extrabold">{t.hero.captionTitle}</p>
-                <p className="text-white/60">{t.hero.captionSub}</p>
+                <p className="truncate text-xs text-white/60 sm:text-sm">{t.hero.captionSub}</p>
               </div>
             </div>
           </motion.div>
 
-          {/* floating card 1 — civil defense */}
-          <motion.div
-            style={{ x: cardX, y: cardY }}
-            className="absolute -top-5 -start-3 sm:-start-8 animate-float-y"
-          >
-            <div className="flex items-center gap-3 rounded-2xl border border-white/15 bg-charcoal/90 px-4 py-3 shadow-xl shadow-black/50 backdrop-blur-md">
-              <span className="flex size-11 items-center justify-center rounded-xl bg-brand/15 text-brand-bright">
-                <ShieldCheck className="size-6" />
-              </span>
-              <div>
-                <p className="text-sm font-extrabold">{t.hero.float1Title}</p>
-                <p className="text-sm font-extrabold text-brand-bright">
-                  {t.hero.float1Sub}
+          {/* badge cards — stacked cleanly below photo on mobile/tablet, floating on desktop */}
+          <div className="mt-4 grid grid-cols-1 gap-3 min-[420px]:grid-cols-2 lg:contents">
+            {/* floating card 1 — civil defense */}
+            <motion.div
+              style={{ x: cardX, y: cardY }}
+              className="lg:absolute lg:-top-5 lg:-inset-s-8 lg:animate-float-y"
+            >
+              <div className="flex h-full items-center gap-3 rounded-2xl border border-white/15 bg-charcoal/90 px-4 py-3 shadow-xl shadow-black/50 backdrop-blur-md">
+                <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-brand/15 text-brand-bright sm:size-11">
+                  <ShieldCheck className="size-5 sm:size-6" />
+                </span>
+                <div>
+                  <p className="text-xs font-extrabold sm:text-sm">{t.hero.float1Title}</p>
+                  <p className="text-xs font-extrabold text-brand-bright sm:text-sm">
+                    {t.hero.float1Sub}
+                  </p>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* floating card 2 — rating */}
+            <motion.div
+              style={{ x: cardX, y: cardY }}
+              className="lg:absolute lg:bottom-0 lg:-inset-e-6 lg:animate-float-y lg:[animation-delay:-3s]"
+            >
+              <div className="h-full rounded-2xl border border-white/15 bg-charcoal/90 px-4 py-3 shadow-xl shadow-black/50 backdrop-blur-md sm:px-5 sm:py-4">
+                <div className="flex items-center gap-1 text-amber-400">
+                  {Array.from({ length: 5 }).map((_, i) => (
+                    <Star key={i} className="size-4 fill-current" />
+                  ))}
+                </div>
+                <p className="mt-1.5 text-sm font-bold">
+                  {t.hero.float2Title}{" "}
+                  <span className="text-brand-bright">{t.hero.float2Sub}</span>
                 </p>
+                <p className="text-xs text-white/55">{t.hero.float2Note}</p>
               </div>
-            </div>
-          </motion.div>
-
-          {/* floating card 2 — rating */}
-          <motion.div
-            style={{ x: cardX, y: cardY }}
-            className="absolute -bottom-6 -end-2 sm:-end-6 animate-float-y [animation-delay:-3s]"
-          >
-            <div className="rounded-2xl border border-white/15 bg-charcoal/90 px-5 py-4 shadow-xl shadow-black/50 backdrop-blur-md">
-              <div className="flex items-center gap-1 text-amber-400">
-                {Array.from({ length: 5 }).map((_, i) => (
-                  <Star key={i} className="size-4 fill-current" />
-                ))}
-              </div>
-              <p className="mt-1.5 text-sm font-bold">
-                {t.hero.float2Title}{" "}
-                <span className="text-brand-bright">{t.hero.float2Sub}</span>
-              </p>
-              <p className="text-xs text-white/55">{t.hero.float2Note}</p>
-            </div>
-          </motion.div>
+            </motion.div>
+          </div>
 
           {/* pulsing red dot accent */}
-          <div className="absolute top-1/2 -end-5 hidden lg:block" aria-hidden="true">
+          <div className="absolute top-1/2 -inset-e-5 hidden lg:block" aria-hidden="true">
             <span className="relative flex size-4">
               <span className="absolute inline-flex size-full animate-ping rounded-full bg-brand opacity-60" />
               <span className="relative inline-flex size-4 rounded-full bg-brand" />
@@ -279,7 +282,7 @@ function Line({
   className?: string;
 }) {
   return (
-    <span className={className}>
+    <span className={className ? `block ${className}` : "block"}>
       <motion.span
         initial={{ opacity: 0, y: 34 }}
         animate={{ opacity: 1, y: 0 }}

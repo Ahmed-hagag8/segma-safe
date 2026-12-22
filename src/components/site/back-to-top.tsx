@@ -22,7 +22,7 @@ export function BackToTop() {
           animate={{ opacity: 1, y: 0, scale: 1 }}
           exit={{ opacity: 0, y: 24, scale: 0.8 }}
           whileHover={{ y: -4 }}
-          className="fixed bottom-6 start-6 z-40 flex size-12 items-center justify-center rounded-2xl bg-brand text-white shadow-xl shadow-brand/40 transition-colors hover:bg-brand-dark"
+          className="fixed bottom-4 start-4 z-40 flex size-11 items-center justify-center rounded-2xl bg-brand text-white shadow-xl shadow-brand/40 transition-colors hover:bg-brand-dark sm:bottom-6 sm:start-6 sm:size-12"
         >
           <ArrowUp className="size-6" />
         </motion.a>

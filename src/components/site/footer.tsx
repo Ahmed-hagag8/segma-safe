@@ -13,9 +13,9 @@ export function Footer() {
   return (
     <footer className="mt-auto bg-ink text-white">
       {/* top strip */}
-      <div className="h-1.5 bg-gradient-to-l from-brand via-brand-bright to-brand-dark" />
+      <div className="h-1.5 bg-linear-to-l from-brand via-brand-bright to-brand-dark" />
 
-      <div className="container-site grid gap-12 py-16 lg:grid-cols-[1.3fr_0.7fr_0.8fr_1fr]">
+      <div className="container-site grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.3fr_0.7fr_0.8fr_1fr]">
         {/* brand */}
         <div>
           <a href="#home" className="inline-flex items-center gap-3">

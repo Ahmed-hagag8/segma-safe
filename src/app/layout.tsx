@@ -148,7 +148,7 @@ export default function RootLayout({
       >
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:start-4 focus:z-[100] focus:rounded-xl focus:bg-brand focus:px-4 focus:py-2.5 focus:text-white focus:shadow-xl focus:outline-none"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:inset-s-4 focus:z-100 focus:rounded-xl focus:bg-brand focus:px-4 focus:py-2.5 focus:text-white focus:shadow-xl focus:outline-none"
         >
           تخطي إلى المحتوى الرئيسي
         </a>

@@ -29,9 +29,9 @@ export function WhyUs() {
           />
 
           <Reveal delay={0.25}>
-            <div className="relative mt-10 overflow-hidden rounded-3xl bg-ink p-8 text-white shadow-2xl shadow-ink/30 dark:border dark:border-white/15">
+            <div className="relative mt-10 overflow-hidden rounded-3xl bg-ink p-5 text-white shadow-2xl shadow-ink/30 dark:border dark:border-white/15 sm:p-8">
               <div
-                className="absolute -end-16 -top-16 size-52 rounded-full bg-brand/30 blur-3xl"
+                className="absolute -inset-e-16 -top-16 size-52 rounded-full bg-brand/30 blur-3xl"
                 aria-hidden="true"
               />
               <div className="relative flex items-center gap-5">
@@ -49,7 +49,7 @@ export function WhyUs() {
                   </p>
                 </div>
               </div>
-              <div className="relative mt-7 grid grid-cols-2 gap-3">
+              <div className="relative mt-7 grid grid-cols-1 gap-3 min-[420px]:grid-cols-2">
                 {t.why.miniBadges.map((label, i) => {
                   const Icon = MINI_BADGE_ICONS[i];
                   return (
@@ -74,7 +74,7 @@ export function WhyUs() {
               <motion.div
                 whileHover={{ x: -6 }}
                 transition={{ type: "spring", stiffness: 260, damping: 20 }}
-                className="group flex gap-5 rounded-3xl border border-border bg-card p-6 shadow-sm transition-all hover:border-brand/30 hover:shadow-xl hover:shadow-brand/10"
+                className="group flex gap-3.5 rounded-3xl border border-border bg-card p-4 shadow-sm transition-all hover:border-brand/30 hover:shadow-xl hover:shadow-brand/10 sm:gap-5 sm:p-6"
               >
                 <span className="relative flex size-13 shrink-0 items-center justify-center rounded-2xl bg-accent font-mono text-xl font-bold text-brand transition-colors group-hover:bg-brand group-hover:text-white">
                   <motion.span
@@ -100,7 +100,7 @@ export function WhyUs() {
                     {point.desc}
                   </p>
                 </div>
-                <CheckCircle2 className="ms-auto mt-1 size-5 shrink-0 text-brand opacity-0 transition-opacity group-hover:opacity-100" />
+                <CheckCircle2 className="ms-auto mt-1 hidden size-5 shrink-0 text-brand opacity-0 transition-opacity group-hover:opacity-100 sm:block" />
               </motion.div>
             </StaggerItem>
           ))}

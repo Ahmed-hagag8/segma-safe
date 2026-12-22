@@ -71,7 +71,7 @@ export function Process() {
                   {/* mobile connector */}
                   {i < t.process.steps.length - 1 && (
                     <span
-                      className="absolute start-[52px] top-[104px] h-8 w-1 rounded-full bg-gradient-to-b from-brand to-brand/20 sm:hidden"
+                      className="mx-auto mt-6 block h-6 w-0.5 rounded-full bg-gradient-to-b from-brand to-brand/20 sm:hidden"
                       aria-hidden="true"
                     />
                   )}

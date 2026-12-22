@@ -16,10 +16,10 @@ export function About() {
   const { t } = useLanguage();
 
   return (
-    <section id="about" className="scroll-mt-20 bg-background py-20 lg:py-28">
+    <section id="about" className="scroll-mt-20 overflow-x-clip bg-background py-20 lg:py-28">
       <div className="container-site grid items-center gap-14 lg:grid-cols-2">
         {/* visual collage */}
-        <div className="relative mx-auto w-full max-w-[540px]">
+        <div className="relative mx-auto w-full max-w-[540px] pb-12 sm:pb-0">
           <Parallax distance={26}>
             <Reveal>
               <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] shadow-2xl shadow-ink/20">
@@ -33,7 +33,7 @@ export function About() {
               </div>
             </Reveal>
           </Parallax>
-          <Parallax distance={-20} className="absolute -bottom-10 end-2 w-[46%] sm:-end-6">
+          <Parallax distance={-20} className="absolute bottom-0 end-0 w-[46%] sm:-bottom-10 sm:-end-6">
             <Reveal delay={0.2}>
               <div className="relative aspect-square overflow-hidden rounded-3xl border-4 border-background shadow-xl shadow-ink/25">
                 <Image
@@ -47,10 +47,10 @@ export function About() {
             </Reveal>
           </Parallax>
           {/* certified stamp */}
-          <Parallax distance={12} className="absolute -top-6 -start-2 sm:-start-8">
+          <Parallax distance={12} className="absolute -top-6 start-0 sm:-start-8">
             <Reveal delay={0.35}>
-              <div className="flex items-center gap-3 rounded-2xl bg-ink px-5 py-4 text-white shadow-xl shadow-ink/40 animate-float-y">
-                <ShieldCheck className="size-9 text-brand-bright" />
+              <div className="flex items-center gap-2.5 rounded-2xl bg-ink px-3.5 py-2.5 text-white shadow-xl shadow-ink/40 animate-float-y sm:gap-3 sm:px-5 sm:py-4">
+                <ShieldCheck className="size-7 text-brand-bright sm:size-9" />
                 <div className="text-sm leading-5">
                   <p className="font-black">{t.about.stampTitle}</p>
                   <p className="text-white/60">{t.about.stampSub}</p>

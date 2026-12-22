@@ -46,13 +46,13 @@ export function CtaBand() {
         </Reveal>
 
         <Reveal delay={0.15}>
-          <div className="flex flex-wrap items-center justify-center gap-3.5">
-            <Magnetic>
+          <div className="flex w-full flex-col items-stretch justify-center gap-3.5 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center">
+            <Magnetic className="w-full sm:w-auto">
               <a
                 href={whatsappUrl(lang)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 rounded-xl bg-white px-7 py-4 text-base font-extrabold text-brand-dark shadow-xl transition-all hover:-translate-y-1 hover:shadow-2xl"
+                className="inline-flex w-full items-center justify-center gap-2.5 rounded-xl bg-white px-7 py-4 text-base font-extrabold text-brand-dark shadow-xl transition-all hover:-translate-y-1 hover:shadow-2xl sm:w-auto"
               >
                 <WhatsAppIcon className="size-6 text-[#1da851]" />
                 {t.cta.whatsapp}
@@ -60,7 +60,7 @@ export function CtaBand() {
             </Magnetic>
             <a
               href={`tel:${PHONES[0].intl}`}
-              className="group inline-flex items-center gap-2.5 rounded-xl border-2 border-white/70 px-7 py-[14px] text-base font-extrabold text-white transition-all hover:-translate-y-1 hover:border-white hover:bg-white/10"
+              className="group inline-flex w-full items-center justify-center gap-2.5 rounded-xl border-2 border-white/70 px-7 py-[14px] text-base font-extrabold text-white transition-all hover:-translate-y-1 hover:border-white hover:bg-white/10 sm:w-auto"
             >
               <Phone className="size-5 transition-transform group-hover:rotate-12" />
               <span dir="ltr" className="font-mono">{PHONES[0].raw}</span>

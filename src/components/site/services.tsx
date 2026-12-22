@@ -99,7 +99,7 @@ export function Services() {
 
         {reduced ? (
           /* reduced motion: plain static grid */
-          <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {items.map((service, i) => (
               <div key={service.title} className="h-full">
                 <ServiceCard
@@ -115,7 +115,7 @@ export function Services() {
             ))}
           </div>
         ) : (
-          <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {items.map((service, i) => (
               <IgnitionCard
                 key={service.title}

@@ -20,14 +20,14 @@ export function Partners() {
       {/* marquee — ltr wrapper keeps the translate math simple */}
       <div
         dir="ltr"
-        className="relative overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_12%,black_88%,transparent)]"
+        className="relative overflow-hidden py-5 mask-[linear-gradient(to_right,transparent,black_12%,black_88%,transparent)]"
       >
-        <div className="flex w-max animate-marquee items-center gap-4 pe-4 hover:[animation-play-state:paused]">
+        <div className="flex w-max animate-marquee items-center gap-4 pe-4 hover:paused">
           {row.map((brand, i) => (
             <div
               key={`${brand}-${i}`}
               aria-hidden={i >= PARTNERS.length}
-              className="group flex h-16 min-w-[170px] items-center justify-center gap-2 rounded-2xl border border-border bg-card px-7 shadow-sm transition-all hover:-translate-y-1 hover:border-brand/40 hover:shadow-brand/20"
+              className="group flex h-16 min-w-42.5 items-center justify-center gap-2 rounded-2xl border border-border bg-card px-7 shadow-sm transition-all hover:-translate-y-1 hover:border-brand/40 hover:shadow-brand/20"
             >
               <span className="font-mono text-xl font-bold tracking-wider text-foreground/85 transition-colors group-hover:text-brand">
                 {brand}
