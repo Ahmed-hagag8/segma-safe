@@ -1,5 +1,5 @@
 # سيجما سيف — SIGMA SAFE
-
+ 
 موقع شركة سيجما سيف للمقاولات العامة والتوريدات العمومية ونظم الإطفاء والإنذار ومكافحة الحريق.
 
 Built with **Next.js 16 (Turbopack)**, **React 19**, **Tailwind CSS v4**, **Framer Motion**, and **Prisma ORM (SQLite)**.
